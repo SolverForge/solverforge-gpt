@@ -177,3 +177,11 @@ make infer            Interactive inference REPL
 make clean            Delete all weights and tokenizer files
 make help             Show all targets and variables
 ```
+
+## License
+
+Apache-2.0; see [LICENSE](LICENSE).
+
+Redistributions keep the attribution in [NOTICE](NOTICE). The SolverForge name
+and logo are trademarks and are not licensed: a fork or derived product ships
+under its own name.
